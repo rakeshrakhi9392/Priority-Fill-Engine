@@ -1,4 +1,4 @@
-# Limit Order Book (LOB) Engine — C++20
+# Priority Fill Engine — C++20
 
 <!-- Core Project Badges -->
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -7,7 +7,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg?logo=docker)](https://hub.docker.com/)
 [![Benchmarks](https://img.shields.io/badge/Benchmarks-Reproducible-important.svg)](docs/bench.md)
 
-A high-performance C++ matching engine that processes buy/sell orders with exchange-style semantics.  
+**Priority Fill Engine** is a high-performance C++ matching engine that processes buy/sell orders with exchange-style semantics.  
 Demonstrates **low-latency hot-path design**, **cache-friendly data structures**,  
 **reproducible benchmarking**, and **clean build/test tooling**.
 
@@ -916,7 +916,7 @@ It shows how the midprice and spread move over time:
 - **Engaging for reviewers**: GIF evidence lives in the repo; app can be launched in one command.  
 - **Bridges quant + intuition**: more compelling than raw CSVs or tables alone.  
 
-## 📸 Snapshot + Mid-File Replay Proof (LOB)
+## 📸 Snapshot + Mid-File Replay Proof
 
 This section documents how to reproduce and **prove** that  
 taking a snapshot at a cut timestamp + resuming replay from the mid-file tail  
